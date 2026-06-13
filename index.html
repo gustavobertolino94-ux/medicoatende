@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MédicoAtende</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f7fa;
+}
+
+header{
+    background:#1565c0;
+    color:white;
+    padding:20px;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.botao{
+    background:white;
+    color:#1565c0;
+    padding:15px 25px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+
+.formulario{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    margin-top:40px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+input,select,textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#1565c0;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    width:100%;
+    cursor:pointer;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">MédicoAtende</div>
+</header>
+
+<section class="hero">
+
+<h1>Consultas Médicas Imediatas</h1>
+
+<p>
+Sem agenda. Sem espera.
+Conectamos pacientes a médicos online em minutos.
+</p>
+
+<a href="#consulta" class="botao">
+Solicitar Consulta Agora
+</a>
+
+</section>
+
+<div class="container">
+
+<h2>Especialidades</h2>
+
+<br>
+
+<div class="cards">
+
+<div class="card">
+<h3>Psiquiatria</h3>
+<p>Médicos com Pós-graduação e RQE.</p>
+</div>
+
+<div class="card">
+<h3>Clínica Geral</h3>
+<p>Atendimento rápido e resolutivo.</p>
+</div>
+
+<div class="card">
+<h3>Pediatria</h3>
+<p>Atendimento infantil especializado.</p>
+</div>
+
+<div class="card">
+<h3>Geriatria</h3>
+<p>Cuidado especializado para idosos.</p>
+</div>
+
+<div class="card">
+<h3>Nutrição</h3>
+<p>Acompanhamento nutricional online.</p>
+</div>
+
+<div class="card">
+<h3>Psicologia</h3>
+<p>Terapia online com profissionais qualificados.</p>
+</div>
+
+</div>
+
+<div class="formulario" id="consulta">
+
+<h2>Solicitar Consulta</h2>
+
+<input type="text" placeholder="Nome completo">
+
+<select>
+<option>Escolha a especialidade</option>
+<option>Psiquiatria</option>
+<option>Clínica Geral</option>
+<option>Pediatria</option>
+<option>Geriatria</option>
+<option>Nutrição</option>
+<option>Psicologia</option>
+</select>
+
+<textarea rows="5" placeholder="Descreva brevemente sua necessidade"></textarea>
+
+<button>
+Procurar Médico Online
+</button>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>MédicoAtende</h3>
+
+<p>
+Consultas online imediatas • Telemedicina moderna • Integração futura com Memed
+</p>
+
+</footer>
+
+</body>
+</html>
